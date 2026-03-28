@@ -1,0 +1,44 @@
+# Virtual Environment
+venv/
+env/
+cipherx/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Encryption test files
+*.enc
+*.dec
+
+# Sensitive data
+*.key
+*.pem
+config.ini
+.env
+
+# Distribution
+dist/
+build/
+*.egg-info/
